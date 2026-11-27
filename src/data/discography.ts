@@ -2738,6 +2738,11 @@ const raw: Omit<Track, "sortDate">[] = [
     title: "HYPER!!",
     tieIn: "「配信者ハイパーゲーム大会 FINAL」テーマソング",
     note: "作詞:大石昌良・加藤純一、作曲:大石昌良、編曲:大石昌良・eba。11/28・29開催の東京ドーム公演オープニングで大石昌良本人による生歌唱パフォーマンスが予定されている。",
+    slug: "hyper",
+    image: "hyper",
+    description: "「配信者ハイパーゲーム大会 FINAL」のテーマソングとして書き下ろされたデジタルシングル。作詞は大石昌良・加藤純一、作曲は大石昌良、編曲は大石昌良・ebaが担当。",
+    appleMusic: "https://music.apple.com/jp/album/hyper/6834219348?i=6834219354",
+    spotify: "https://open.spotify.com/track/7Lx8BGOuc3B7XoswNYywWq",
   },
   {
     group: "オーイシマサヨシ",
