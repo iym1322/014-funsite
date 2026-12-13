@@ -146,10 +146,12 @@ export const schedule: ScheduleEvent[] = [
   { date: "2026-12-16", title: "森口博子「ANISON COVERS 3」リリース", type: "release", note: "オーイシマサヨシがゲスト歌唱参加(「CARNIVAL・BABEL ～カルナバル・バベル～」)", sourceUrl: "https://www.014014.jp/news/7973" },
   { date: "2026-12-17", title: "CLUB014限定！オーイシマサヨシ忘年会ライブ", type: "live", note: "心斎橋BIGCAT(大阪公演)", sourceUrl: "https://www.014014.jp/news/8039" },
   { date: "2026-12-26", title: "COUNTDOWN JAPAN 26/27 supported by au", type: "live", note: "幕張メッセ 国際展示場 1〜11ホール(オーイシマサヨシの出演は12/26のみ)", sourceUrl: "https://www.014014.jp/news/8082" },
+  { date: "2026-12-31", title: "第10回 ももいろ歌合戦", type: "live", note: "有明アリーナ。出演:ももいろクローバーZ／オーイシマサヨシ and more…", sourceUrl: "https://www.014014.jp/schedules/8143" },
 
   // 2027（現時点で発表済みの予定）
   { date: "2027-01-30", title: "スガ シカオ 30th ANNIVERSARY TOUR 2027 “ACOUSTIC SUPERNOVA” 宮城公演", type: "live", note: "トークネットホール仙台(大石昌良ゲスト出演)", sourceUrl: "https://www.014014.jp/news/7932" },
   { date: "2027-03-13", title: "ANISAMA FUKUOKA 2027", type: "live", note: "みずほPayPayドーム福岡(オーイシマサヨシの出演は3/13のみ)", sourceUrl: "https://www.014014.jp/news/8091" },
+  { date: "2027-01-10", title: "「ミスマッチマーチ feat.莉犬」デジタルリリース", type: "release", note: "TVアニメ『俺と悠兄！』オープニングテーマ", href: "/works/mismatch-march", sourceUrl: "https://www.014014.jp/discography/8156" },
   { date: "2027-02-27", title: "オーイシ横アリ Day1", type: "live", note: "横浜アリーナ", sourceUrl: officialLiveSchedule },
   { date: "2027-02-28", title: "オーイシ横アリ Day2", type: "live", note: "横浜アリーナ", sourceUrl: officialLiveSchedule },
   { date: "2027-10-23", title: "オーイシ武道館 Vol.4", type: "live", note: "日本武道館", sourceUrl: "https://www.014014.jp/news/8002" },
