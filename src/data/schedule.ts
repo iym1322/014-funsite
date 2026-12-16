@@ -148,6 +148,7 @@ export const schedule: ScheduleEvent[] = [
   { date: "2026-12-26", title: "COUNTDOWN JAPAN 26/27 supported by au", type: "live", note: "幕張メッセ 国際展示場 1〜11ホール(オーイシマサヨシの出演は12/26のみ)", sourceUrl: "https://www.014014.jp/news/8082" },
 
   // 2027（現時点で発表済みの予定）
+  { date: "2027-01-10", title: "オーイシマサヨシ「ミスマッチマーチ feat.莉犬」デジタルリリース", type: "release", note: "TVアニメ『俺と悠兄！』オープニングテーマ", sourceUrl: "https://www.014014.jp/news/8154" },
   { date: "2027-01-30", title: "スガ シカオ 30th ANNIVERSARY TOUR 2027 “ACOUSTIC SUPERNOVA” 宮城公演", type: "live", note: "トークネットホール仙台(大石昌良ゲスト出演)", sourceUrl: "https://www.014014.jp/news/7932" },
   { date: "2027-03-13", title: "ANISAMA FUKUOKA 2027", type: "live", note: "みずほPayPayドーム福岡(オーイシマサヨシの出演は3/13のみ)", sourceUrl: "https://www.014014.jp/news/8091" },
   { date: "2027-02-27", title: "オーイシ横アリ Day1", type: "live", note: "横浜アリーナ", sourceUrl: officialLiveSchedule },
