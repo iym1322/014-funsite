@@ -2747,6 +2747,16 @@ const raw: Omit<Track, "sortDate">[] = [
   {
     group: "オーイシマサヨシ",
     type: "シングル",
+    date: "2027.01.10",
+    title: "ミスマッチマーチ feat.莉犬",
+    tieIn: "TVアニメ『俺と悠兄！』オープニングテーマ",
+    slug: "mismatch-march",
+    description: "2027年1月放送開始のTVアニメ『俺と悠兄！』のオープニングテーマとして書き下ろされた新曲。莉犬をフィーチャリングに迎えた一曲。",
+    youtube: "https://youtu.be/gVausulga54",
+  },
+  {
+    group: "オーイシマサヨシ",
+    type: "シングル",
     date: "2025.09.01",
     title: "Butter-Fly - From THE FIRST TAKE",
     note: "angela、オーイシマサヨシ、奥井雅美、TrySail、FLOWによる合同歌唱",
